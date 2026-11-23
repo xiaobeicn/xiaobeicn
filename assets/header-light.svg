@@ -15,7 +15,7 @@
     <path d="M864 206h10v-10"/>
   </g>
   <text x="32" y="20" font-family="ui-monospace,'SF Mono','JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="12" fill="#656D76"><tspan fill="#9A6700">$</tspan> cat README.md</text>
-  <text x="848" y="20" text-anchor="end" font-family="ui-monospace,'SF Mono','JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="12" fill="#656D76">main · 2026-11-17</text>
+  <text x="848" y="20" text-anchor="end" font-family="ui-monospace,'SF Mono','JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="12" fill="#656D76">main · 2026-11-23</text>
   <line x1="1" y1="30" x2="879" y2="30" stroke="#D0D7DE" stroke-width="1"/>
   <text x="32" y="74" font-family="ui-monospace,'SF Mono','JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="34" font-weight="700" letter-spacing="1" fill="#1F2328">xiaobeicn<tspan fill="#9A6700">▋</tspan></text>
   <text x="32" y="102" font-family="ui-monospace,'SF Mono','JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="14" fill="#1F2328">Dissecting AI agent harnesses, curating signal since 2013.</text>
@@ -25,7 +25,7 @@
   <line x1="720" y1="44" x2="720" y2="156" stroke="#D0D7DE" stroke-width="1"/>
   <line x1="592" y1="100" x2="848" y2="100" stroke="#D0D7DE" stroke-width="1"/>
   <text x="608" y="66" font-family="ui-monospace,'SF Mono','JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="10" letter-spacing="1.5" fill="#656D76">STARRED</text>
-  <text x="608" y="92" font-family="ui-monospace,'SF Mono','JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="24" font-weight="700" fill="#9A6700">2,333</text>
+  <text x="608" y="92" font-family="ui-monospace,'SF Mono','JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="24" font-weight="700" fill="#9A6700">2,341</text>
   <text x="736" y="66" font-family="ui-monospace,'SF Mono','JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="10" letter-spacing="1.5" fill="#656D76">LISTS</text>
   <text x="736" y="92" font-family="ui-monospace,'SF Mono','JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="24" font-weight="700" fill="#1F2328">11</text>
   <text x="608" y="122" font-family="ui-monospace,'SF Mono','JetBrains Mono','Fira Code',Menlo,Consolas,monospace" font-size="10" letter-spacing="1.5" fill="#656D76">SINCE</text>
